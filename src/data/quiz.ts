@@ -382,7 +382,14 @@ export const quiz: Record<string, QuizNode> = {
     question: "Is knowledge above all an instrument of domination to be exposed?",
     options: [
       { label: "Yes", to: "r:Critical theory" },
-      { label: "No — what remains is play and difference", to: "r:Postmodernism" },
+      { label: "No — what remains is play and difference", to: "q:k12" },
+    ],
+  },
+  k12: {
+    question: "Do language and discourse shape knowledge without ever fixing its meaning once and for all?",
+    options: [
+      { label: "Yes — question stable meanings and categories", to: "r:Post-structuralism" },
+      { label: "My focus is rejecting grand narratives and embracing plural perspectives", to: "r:Postmodernism" },
     ],
   },
 

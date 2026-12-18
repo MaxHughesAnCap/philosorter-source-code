@@ -238,6 +238,15 @@ export const philosophies: Record<string, School> = {
     colors: ["#1c1c22", "#e14a6c", "#4bd6c0"],
     pattern: "bend",
   },
+  "Post-structuralism": {
+    quote: "There is nothing outside of the text.",
+    thinker: "Jacques Derrida",
+    blurb:
+      "Knowledge takes shape through language, discourse and historically changing relations of power. Post-structuralist thinkers question fixed meanings, universal categories and a stable knowing subject, examining how interpretations are produced and how their apparent certainties can unravel.",
+    tradition: "Continental philosophy · Epistemology",
+    colors: ["#25223b", "#b8a1d9", "#e9d9b8"],
+    pattern: "quarter",
+  },
   "Critical theory": {
     quote: "The whole is the false.",
     thinker: "Theodor Adorno",
